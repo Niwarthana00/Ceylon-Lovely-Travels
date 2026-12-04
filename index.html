@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ceylon Lovely Travels | Explore Sri Lanka</title>
+  <meta
+    name="description"
+    content="Discover Sri Lanka with Ceylon Lovely Travels. Island destinations, tea country trails, wildlife safaris, boutique stays, and trip planning."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand-logo" aria-label="Ceylon Lovely Travels Home">
+        <img src="assets/images/logo.png" alt="Ceylon Lovely Travels" />
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+
+        <div class="nav-item--has-drop">
+          <a href="#destinations" class="nav-link">Destinations ▾</a>
+          <div class="nav-dropdown">
+            <a href="#destinations">Sigiriya &amp; Cultural Triangle <span>→</span></a>
+            <a href="#destinations">Galle Fort &amp; South Coast <span>→</span></a>
+            <a href="#destinations">Ella &amp; Tea Highlands <span>→</span></a>
+            <a href="#destinations">Yala Wildlife Reserve <span>→</span></a>
+            <a href="#destinations">Mirissa Turquoise Bays <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="nav-item--has-drop">
+          <a href="#experiences" class="nav-link">Experiences ▾</a>
+          <div class="nav-dropdown">
+            <a href="#experiences">Coastal &amp; Ocean Escapes <span>→</span></a>
+            <a href="#experiences">Misty Mountains &amp; Rail <span>→</span></a>
+            <a href="#experiences">Wildlife &amp; Safaris <span>→</span></a>
+            <a href="#experiences">Culinary &amp; Tea Trails <span>→</span></a>
+            <a href="#experiences">Ayurveda &amp; Wellness <span>→</span></a>
+          </div>
+        </div>
+
+        <a href="#stays" class="nav-link">Stays &amp; Hotels</a>
+        <a href="#plan-trip" class="nav-link">Plan Your Trip</a>
+        <a href="#journal" class="nav-link">Travel Journal</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#plan-trip" class="btn btn--primary">Plan My Journey</a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero__bg">
+        <video
+          id="heroVideo"
+          class="hero__video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="assets/images/hero-poster.jpg"
+          aria-label="Aerial view of ocean waves along sandy coast"
+        >
+          <source src="assets/video/hero-ceylon.webm" type="video/webm" />
+          <img
+            src="assets/images/hero-poster.jpg"
+            alt="Ocean waves along tropical sandy coast"
+          />
+        </video>
+      </div>
+      <div class="hero__scrim"></div>
+      <button
+        type="button"
+        class="hero__video-toggle"
+        id="heroVideoToggle"
+        aria-label="Pause background video"
+      >
+        <span id="heroVideoIcon">❚❚</span>
+        <span id="heroVideoLabel">Pause Video</span>
+      </button>
+
+      <div class="container">
+        <div class="hero__content">
+          <span class="hero__badge">Ceylon Lovely Travels | Island Discovery</span>
+          <h1 class="hero__title">
+            Feel the Rhythm of <em>Ceylon,</em> Every Season
+          </h1>
+          <p class="hero__subtitle">
+            From turquoise southern coves and coral lagoons to misty tea hills and ancient rock fortresses, discover an island packed with character at every turn.
+          </p>
+          <div class="hero__ctas">
+            <a href="#destinations" class="btn btn--primary">Explore Destinations</a>
+            <a href="#plan-trip" class="btn btn--glass">Build Your Itinerary</a>
+          </div>
+        </div>
+
+        <div class="hero__quickbar" aria-label="Quick Island Highlights">
+          <a href="#destinations" class="quickbar-item">
+            <div class="quickbar-item__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 12c2-3 4-3 6 0s4 3 6 0 4-3 6 0" />
+                <path d="M2 17c2-3 4-3 6 0s4 3 6 0 4-3 6 0" />
+              </svg>
+            </div>
+            <div>
+              <strong>Golden Coastlines</strong>
+              <span>Galle, Mirissa &amp; Trincomalee</span>
+            </div>
+          </a>
+
+          <a href="#experiences" class="quickbar-item">
+            <div class="quickbar-item__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m3 18 6-9 5 6 3-4 4 7H3Z" />
+              </svg>
+            </div>
+            <div>
+              <strong>Tea Highlands</strong>
+              <span>Ella, Hatton &amp; Scenic Rail</span>
+            </div>
+          </a>
+
+          <a href="#experiences" class="quickbar-item">
+            <div class="quickbar-item__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <polygon points="10,14 14,10 15,15 10,14" />
+              </svg>
+            </div>
+            <div>
+              <strong>Wild Safaris</strong>
+              <span>Yala, Wilpattu &amp; Minneriya</span>
+            </div>
+          </a>
+
+          <a href="#stays" class="quickbar-item">
+            <div class="quickbar-item__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 21h18M5 21V8l7-5 7 5v13" />
+                <path d="M9 21v-6h6v6" />
+              </svg>
+            </div>
+            <div>
+              <strong>Boutique Stays</strong>
+              <span>Handpicked Villas &amp; Lodges</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Welcome -->
+    <section class="section section--tint" id="about">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Welcome to Sri Lanka</span>
+          <h2 class="section-heading">One Compact Island, <span>Endless Worlds</span></h2>
+          <p class="section-lead">
+            Few places pack ancient UNESCO kingdoms, wild elephant plains, misty tea estates, and palm-fringed reefs within just a few hours' drive.
+          </p>
+        </div>
+
+        <div class="welcome-grid">
+          <article class="pillar-card">
+            <div class="pillar-card__icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="5" />
+                <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+              </svg>
+            </div>
+            <h3>Sunlit Year-Round</h3>
+            <p>Alternating coastal monsoons mean calm waters and clear skies are always waiting on one side of the island.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+              </svg>
+            </div>
+            <h3>Trusted Local Guides</h3>
+            <p>Explore comfortably with licensed island specialists, private chauffeur-guides, and knowledgeable local hosts.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <h3>Short Scenic Drives</h3>
+            <p>Start the morning by the southern surf and reach cool mountain tea plantations in time for afternoon tea.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+              </svg>
+            </div>
+            <h3>Tailored Hospitality</h3>
+            <p>Every route adapts to your pace, from eco-lodges and coastal villas to heritage city stays.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinations -->
+    <section class="section" id="destinations">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Signature Destinations</span>
+            <h2 class="section-heading">Where Will <span>Ceylon</span> Take You?</h2>
+            <p class="section-lead">
+              Filter by region or select any card to preview local highlights and travel ideas.
+            </p>
+          </div>
+
+          <div class="filter-pills" role="group" aria-label="Filter destinations by region">
+            <button class="filter-pill active" data-region="all">All Regions</button>
+            <button class="filter-pill" data-region="heritage">Cultural Triangle</button>
+            <button class="filter-pill" data-region="coast">Southern Coast</button>
+            <button class="filter-pill" data-region="highlands">Hill Country</button>
+            <button class="filter-pill" data-region="wildlife">Wilderness</button>
+          </div>
+        </div>
+
+        <div class="dest-grid">
+          <article
+            class="dest-card dest-card--featured"
+            data-region="heritage"
+            data-modal-img="assets/images/dest-sigiriya.jpg"
+            data-modal-tag="Cultural Triangle | UNESCO Heritage"
+            data-modal-title="Sigiriya &amp; Ancient Kingdoms"
+            data-modal-desc="Climb the 5th-century sky citadel of Sigiriya at dawn, wander tranquil royal water gardens, and cycle past centuries-old stupas in Polonnaruwa and Anuradhapura."
+            data-modal-highlights="Lion Rock Sunrise, Royal Water Gardens, Pidurangala Panorama, Minneriya Safari"
+          >
+            <div class="dest-card__media">
+              <img src="assets/images/dest-sigiriya.jpg" alt="Sigiriya Rock Fortress overlooking forest canopy" />
+            </div>
+            <div class="dest-card__overlay"></div>
+            <div class="dest-card__body">
+              <span class="dest-card__tag">Cultural Triangle</span>
+              <h3>Sigiriya &amp; Ancient Kingdoms</h3>
+              <p>Rise above emerald jungle canopies atop an ancient rock fortress and explore royal frescoes and water gardens.</p>
+              <span class="dest-card__link">Explore Guide →</span>
+            </div>
+          </article>
+
+          <article
+            class="dest-card"
+            data-region="coast"
+            data-modal-img="assets/images/dest-galle.jpg"
+            data-modal-tag="Southern Coast | Living History"
+            data-modal-title="Galle Fort &amp; Southern Bays"
+            data-modal-desc="Stroll cobblestone lanes lined with spice boutiques, ocean-view ramparts, and the iconic white lighthouse overlooking coral bays."
+            data-modal-highlights="17th-Century Ramparts, Galle Lighthouse, Boutique Cafés, Unawatuna Reef"
+          >
+            <div class="dest-card__media">
+              <img src="assets/images/dest-galle.jpg" alt="Galle Fort lighthouse and coast at sunset" />
+            </div>
+            <div class="dest-card__overlay"></div>
+            <div class="dest-card__body">
+              <span class="dest-card__tag">Southern Coast</span>
+              <h3>Galle Fort</h3>
+              <p>Cobblestone charm, boutique galleries, and sunset walks along historic sea bastions.</p>
+              <span class="dest-card__link">Explore Guide →</span>
+            </div>
+          </article>
+
+          <article
+            class="dest-card"
+            data-region="highlands"
+            data-modal-img="assets/images/dest-ella.jpg"
+            data-modal-tag="Hill Country | Scenic Highlands"
+            data-modal-title="Ella &amp; The Tea Trails"
+            data-modal-desc="Ride the legendary highland railway across stone arches, hike Little Adam's Peak through rolling tea gardens, and wake up to mountain waterfalls."
+            data-modal-highlights="Nine Arch Viaduct, Little Adam's Peak, Tea Estate Tastings, Ravana Falls"
+          >
+            <div class="dest-card__media">
+              <img src="assets/images/dest-ella.jpg" alt="Train crossing Nine Arch Bridge in Ella" />
+            </div>
+            <div class="dest-card__overlay"></div>
+            <div class="dest-card__body">
+              <span class="dest-card__tag">Hill Country</span>
+              <h3>Ella &amp; Tea Highlands</h3>
+              <p>Iconic mountain railways, green tea slopes, and misty trails above dramatic valleys.</p>
+              <span class="dest-card__link">Explore Guide →</span>
+            </div>
+          </article>
+
+          <article
+            class="dest-card"
+            data-region="wildlife"
+            data-modal-img="assets/images/dest-yala.jpg"
+            data-modal-tag="Wilderness | National Parks"
+            data-modal-title="Yala &amp; Wild Safaris"
+            data-modal-desc="Set out on sunrise and dusk 4x4 game drives through coastal lagoons and dry-zone scrub home to wild elephants, leopards, and vibrant birdlife."
+            data-modal-highlights="Elephant Herds, Leopard Tracking, Coastal Lagoons, Birdwatching"
+          >
+            <div class="dest-card__media">
+              <img src="assets/images/dest-yala.jpg" alt="Wild Sri Lankan elephants in dry-zone grasslands" />
+            </div>
+            <div class="dest-card__overlay"></div>
+            <div class="dest-card__body">
+              <span class="dest-card__tag">Wilderness</span>
+              <h3>Yala &amp; Dry Zone Parks</h3>
+              <p>Golden grasslands and quiet lakes teeming with elephants, leopards, and seasonal birds.</p>
+              <span class="dest-card__link">Explore Guide →</span>
+            </div>
+          </article>
+
+          <article
+            class="dest-card"
+            data-region="coast"
+            data-modal-img="assets/images/dest-mirissa.jpg"
+            data-modal-tag="Turquoise Bays | Marine Life"
+            data-modal-title="Mirissa &amp; Weligama Coves"
+            data-modal-desc="Set sail at dawn to spot blue whales in deep coastal waters, catch gentle beginner surf waves in Weligama, and unwind beneath coconut palms."
+            data-modal-highlights="Whale Watching, Palm-Lined Headlands, Gentle Surf Bays, Sunset Seafood"
+          >
+            <div class="dest-card__media">
+              <img src="assets/images/dest-mirissa.jpg" alt="Mirissa beach golden sand and palm headland" />
+            </div>
+            <div class="dest-card__overlay"></div>
+            <div class="dest-card__body">
+              <span class="dest-card__tag">Coastal Escape</span>
+              <h3>Mirissa &amp; Weligama</h3>
+              <p>Crescent bays popular for beginner surf breaks, reef snorkeling, and whale watching.</p>
+              <span class="dest-card__link">Explore Guide →</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiences -->
+    <section class="section section--tint" id="experiences">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Experiences</span>
+            <h2 class="section-heading">Ways to Fall in Love with <span>Ceylon</span></h2>
+            <p class="section-lead">
+              Whether you travel for spicy street food, misty highland walks, or quiet Ayurvedic retreats, build your days around what you enjoy most.
+            </p>
+          </div>
+          <a href="#plan-trip" class="btn btn--outline">Customize Your Activities</a>
+        </div>
+
+        <div class="exp-grid">
+          <article class="exp-card">
+            <div class="exp-card__img">
+              <img src="assets/images/exp-culinary.jpg" alt="Traditional Sri Lankan rice and curry meal" />
+              <span class="exp-card__badge">Food &amp; Tea Culture</span>
+            </div>
+            <div class="exp-card__content">
+              <h3>A Spice &amp; Culinary Odyssey</h3>
+              <p>Taste aromatic rice and curry spreads, crisp hoppers, local market fruits, and freshly brewed single-estate Ceylon tea.</p>
+              <div class="exp-card__meta">
+                <span>Cooking Classes &amp; Markets</span>
+                <span>Year-Round</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-card__img">
+              <img src="assets/images/exp-tea.jpg" alt="Tea plantations across Nuwara Eliya hills" />
+              <span class="exp-card__badge">Highlands &amp; Trails</span>
+            </div>
+            <div class="exp-card__content">
+              <h3>Misty Mountains &amp; Tea Trails</h3>
+              <p>Walk heritage tea-estate paths through cloud forests, tour working factories, and catch misty sunrise viewpoints.</p>
+              <div class="exp-card__meta">
+                <span>Guided Day &amp; Multi-Day Hikes</span>
+                <span>All Fitness Levels</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-card__img">
+              <img src="assets/images/exp-sunset.jpg" alt="Golden tropical sunset behind coconut palms" />
+              <span class="exp-card__badge">Wellness &amp; Slow Travel</span>
+            </div>
+            <div class="exp-card__content">
+              <h3>Ayurveda &amp; Coastal Serenity</h3>
+              <p>Slow down with traditional herbal therapies, sunrise beachfront yoga, and unhurried evenings beneath coconut palms.</p>
+              <div class="exp-card__meta">
+                <span>Holistic Retreats</span>
+                <span>3 - 14 Day Programs</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seasonal Guide -->
+    <section class="section">
+      <div class="container">
+        <div class="season-band">
+          <div>
+            <span class="eyebrow">Year-Round Island</span>
+            <h2 class="section-heading">Always the Right Time to Visit</h2>
+            <p class="section-lead">
+              Sri Lanka's twin monsoon pattern ensures sunny beaches, calm waters, and active wildlife are always thriving on part of the island.
+            </p>
+            <div class="season-tabs" role="tablist" aria-label="Seasonal travel windows">
+              <button class="season-tab active" data-season="south">Dec - Apr (South &amp; West)</button>
+              <button class="season-tab" data-season="east">May - Sep (East Coast)</button>
+              <button class="season-tab" data-season="highlands">Year-Round Highlands</button>
+            </div>
+          </div>
+
+          <div class="season-panel" aria-live="polite">
+            <div class="season-panel__months" id="seasonMonths">December - April | Peak Sun Season</div>
+            <h3 id="seasonTitle">South &amp; West Coast Bliss + Cultural Heartlands</h3>
+            <p id="seasonSummary">
+              Calm waters along Galle, Mirissa, and Bentota make this the ideal window for whale watching, coastal stays, and sunlit ancient ruins.
+            </p>
+            <ul class="season-highlights" id="seasonHighlights">
+              <li>Blue whale sightings off Mirissa</li>
+              <li>Sunset walks on Galle Fort ramparts</li>
+              <li>Clear sunrise climbs at Sigiriya</li>
+              <li>Snorkeling in Hikkaduwa &amp; Unawatuna</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partner Stays -->
+    <section class="section section--sand" id="stays">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Stays &amp; Boutique Retreats</span>
+            <h2 class="section-heading">Handpicked Stays for <span>Every Horizon</span></h2>
+            <p class="section-lead">
+              Partner villas, misty estate bungalows, and wilderness lodges arranged alongside your Ceylon Lovely Travels itinerary.
+            </p>
+          </div>
+        </div>
+
+        <div class="stays-grid">
+          <article class="stay-card">
+            <div class="stay-card__img">
+              <img src="assets/images/stay-villa.jpg" alt="Beachfront resort pool beneath palms at sunset" />
+              <span class="stay-card__rating">★ 4.9 | Coastal Sanctuary</span>
+            </div>
+            <div class="stay-card__body">
+              <span class="stay-card__location">Galle &amp; West Coast</span>
+              <h3>Turquoise Bay Boutique Villa</h3>
+              <p>Ocean-breeze suites opening onto a palm-lined pool deck and direct sandy beach access for quiet coastal mornings.</p>
+              <div class="stay-amenities">
+                <span>Infinity Pool</span>
+                <span>Ocean View</span>
+                <span>Breakfast Included</span>
+              </div>
+              <div class="stay-card__footer">
+                <div class="stay-price">
+                  <strong>From $165</strong> <span>/ night</span>
+                </div>
+                <button class="btn btn--outline stay-request-btn" data-stay-name="Turquoise Bay Boutique Villa (Coast)">
+                  Request Stay
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="stay-card">
+            <div class="stay-card__img">
+              <img src="assets/images/exp-tea.jpg" alt="Misty tea estate hills in central Sri Lanka" />
+              <span class="stay-card__rating">★ 4.8 | Highland Retreat</span>
+            </div>
+            <div class="stay-card__body">
+              <span class="stay-card__location">Ella &amp; Nuwara Eliya</span>
+              <h3>Emerald Mist Tea Bungalow</h3>
+              <p>Restored veranda rooms surrounded by fragrant Ceylon tea slopes with cozy lounges and guided sunrise estate walks.</p>
+              <div class="stay-amenities">
+                <span>Mountain Views</span>
+                <span>Tea Tasting</span>
+                <span>Private Transfers</span>
+              </div>
+              <div class="stay-card__footer">
+                <div class="stay-price">
+                  <strong>From $140</strong> <span>/ night</span>
+                </div>
+                <button class="btn btn--outline stay-request-btn" data-stay-name="Emerald Mist Tea Bungalow (Highlands)">
+                  Request Stay
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="stay-card">
+            <div class="stay-card__img">
+              <img src="assets/images/dest-yala.jpg" alt="Wilderness safari landscape in southern Sri Lanka" />
+              <span class="stay-card__rating">★ 4.9 | Safari Lodge</span>
+            </div>
+            <div class="stay-card__body">
+              <span class="stay-card__location">Yala Border Wilderness</span>
+              <h3>Ceylon Wild Horizon Eco-Lodge</h3>
+              <p>Tented pavilions tucked beside quiet dry-zone lakes, featuring private 4x4 safari departures and open-air dining.</p>
+              <div class="stay-amenities">
+                <span>4x4 Game Drives</span>
+                <span>Naturalist Guide</span>
+                <span>Eco-Certified</span>
+              </div>
+              <div class="stay-card__footer">
+                <div class="stay-price">
+                  <strong>From $190</strong> <span>/ night</span>
+                </div>
+                <button class="btn btn--outline stay-request-btn" data-stay-name="Ceylon Wild Horizon Eco-Lodge (Yala)">
+                  Request Stay
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plan Your Trip -->
+    <section class="section" id="plan-trip">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Plan Your Trip</span>
+            <h2 class="section-heading">Practical Guides &amp; <span>Tailored Planning</span></h2>
+            <p class="section-lead">
+              Everything you need before arrival, from entry visas and island transport to mapping out your route.
+            </p>
+          </div>
+        </div>
+
+        <div class="plan-layout">
+          <div class="essentials-list">
+            <div class="essential-item open">
+              <button class="essential-trigger" type="button">
+                <span class="essential-trigger__left">
+                  <span class="essential-badge">01</span>
+                  <span>Visa &amp; Entry Requirements (ETA)</span>
+                </span>
+                <span class="essential-chevron">▾</span>
+              </button>
+              <div class="essential-panel">
+                <p>Most visitors apply online for a Sri Lanka Electronic Travel Authorization (ETA) before flying. Carry a passport valid for at least six months from entry along with return flight details.</p>
+              </div>
+            </div>
+
+            <div class="essential-item">
+              <button class="essential-trigger" type="button">
+                <span class="essential-trigger__left">
+                  <span class="essential-badge">02</span>
+                  <span>Getting Around the Island</span>
+                </span>
+                <span class="essential-chevron">▾</span>
+              </button>
+              <div class="essential-panel">
+                <p>Combine air-conditioned private chauffeur-driven vehicles for door-to-door touring with scenic train legs between Kandy, Nanu Oya, and Ella.</p>
+              </div>
+            </div>
+
+            <div class="essential-item">
+              <button class="essential-trigger" type="button">
+                <span class="essential-trigger__left">
+                  <span class="essential-badge">03</span>
+                  <span>Smart Packing for Microclimates</span>
+                </span>
+                <span class="essential-chevron">▾</span>
+              </button>
+              <div class="essential-panel">
+                <p>Bring light cotton or linen clothing for tropical beaches, modest layers covering shoulders and knees for sacred temples, and a warm jacket for cool hill-country nights.</p>
+              </div>
+            </div>
+
+            <div class="essential-item">
+              <button class="essential-trigger" type="button">
+                <span class="essential-trigger__left">
+                  <span class="essential-badge">04</span>
+                  <span>Currency, Connectivity &amp; Etiquette</span>
+                </span>
+                <span class="essential-chevron">▾</span>
+              </button>
+              <div class="essential-panel">
+                <p>The local currency is the Sri Lankan Rupee (LKR). Major hotels and restaurants accept cards, while small cash notes are handy at fruit stalls, tuk-tuks, and local cafés.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="planner-card">
+            <h3>Design Your Ceylon Journey</h3>
+            <p>Choose your travel style and trip length for an instant route recommendation.</p>
+
+            <form id="tripPlannerForm">
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="travellerName">Your Name</label>
+                  <input type="text" id="travellerName" placeholder="e.g., Amaya Perera" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="tripMonth">Preferred Month</label>
+                  <select id="tripMonth">
+                    <option value="January">January</option>
+                    <option value="February">February</option>
+                    <option value="March">March</option>
+                    <option value="April">April</option>
+                    <option value="July">July</option>
+                    <option value="August">August</option>
+                    <option value="December">December</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="tripStyle">Travel Focus</label>
+                  <select id="tripStyle">
+                    <option value="Coast &amp; Heritage">Coast &amp; Heritage</option>
+                    <option value="Wildlife &amp; Wilderness">Wildlife &amp; Wilderness</option>
+                    <option value="Tea Hills &amp; Slow Travel">Tea Hills &amp; Slow Travel</option>
+                    <option value="Family &amp; Culinary Discovery">Family &amp; Culinary Discovery</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="tripDuration">Trip Length</label>
+                  <select id="tripDuration">
+                    <option value="5 Nights / 6 Days">5 Nights / 6 Days</option>
+                    <option value="7 Nights / 8 Days" selected>7 Nights / 8 Days</option>
+                    <option value="10 Nights / 11 Days">10 Nights / 11 Days</option>
+                    <option value="14 Nights / 15 Days">14 Nights / 15 Days</option>
+                  </select>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="stayPreference">Stay Style</label>
+                  <select id="stayPreference">
+                    <option value="Boutique Coastal &amp; Highland Retreats">Boutique Coastal &amp; Highland Retreats</option>
+                    <option value="Luxury Heritage Villas &amp; Eco-Lodges">Luxury Heritage Villas &amp; Eco-Lodges</option>
+                    <option value="Warm Family Guesthouses &amp; 4-Star Resorts">Warm Family Guesthouses &amp; 4-Star Resorts</option>
+                  </select>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="tripNotes">Special Interests or Hotel Requests</label>
+                  <textarea id="tripNotes" rows="2" placeholder="Whale watching, scenic train seats, beachfront villa, dietary notes..."></textarea>
+                </div>
+              </div>
+
+              <div style="margin-top: 1.25rem;">
+                <button type="submit" class="btn btn--primary" style="width: 100%;">
+                  Preview My Custom Route
+                </button>
+              </div>
+            </form>
+
+            <div class="planner-result" id="plannerResult" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journal -->
+    <section class="section section--tint" id="journal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Travel Journal</span>
+            <h2 class="section-heading">Stories from <span>Across the Island</span></h2>
+            <p class="section-lead">
+              Local notes, food highlights, and slow-travel tips from around Sri Lanka.
+            </p>
+          </div>
+        </div>
+
+        <div class="journal-grid">
+          <article class="journal-card">
+            <div class="journal-card__img">
+              <img src="assets/images/dest-galle.jpg" alt="Galle Fort coastal walk" />
+            </div>
+            <div class="journal-card__body">
+              <div class="journal-card__meta">
+                <span>Coastal Heritage</span>
+                <span>• 4 Min Read</span>
+              </div>
+              <h3>48 Golden Hours Inside Galle's Sea-Washed Ramparts</h3>
+              <p>From morning spice markets and colonial architecture to sunset walks beside the white lighthouse.</p>
+              <button
+                class="read-more-btn"
+                data-modal-img="assets/images/dest-galle.jpg"
+                data-modal-tag="Travel Journal | Coastal Heritage"
+                data-modal-title="48 Golden Hours Inside Galle's Sea-Washed Ramparts"
+                data-modal-desc="Start early atop Flag Rock before the midday warmth arrives, then wander Pedlar Street for local crafts, handloom textiles, and iced Ceylon coffee before evening gathers along the western ramparts."
+                data-modal-highlights="Morning Rampart Walk, Spice &amp; Craft Shops, Coral Reef Snorkeling"
+              >
+                Read Story →
+              </button>
+            </div>
+          </article>
+
+          <article class="journal-card">
+            <div class="journal-card__img">
+              <img src="assets/images/exp-culinary.jpg" alt="Sri Lankan rice and curry spread" />
+            </div>
+            <div class="journal-card__body">
+              <div class="journal-card__meta">
+                <span>Island Flavors</span>
+                <span>• 5 Min Read</span>
+              </div>
+              <h3>Inside Sri Lanka's Clay-Pot Kitchens &amp; Tea Gardens</h3>
+              <p>How roasted spices, fresh coconut milk, and crisp hoppers turn everyday roadside meals into something memorable.</p>
+              <button
+                class="read-more-btn"
+                data-modal-img="assets/images/exp-culinary.jpg"
+                data-modal-tag="Travel Journal | Island Flavors"
+                data-modal-title="Inside Sri Lanka's Clay-Pot Kitchens &amp; Tea Gardens"
+                data-modal-desc="Every region of Sri Lanka seasons its dishes differently, from tangy southern fish ambul thiyal to creamy upcountry jackfruit curries paired with a pot of freshly brewed Ceylon black tea."
+                data-modal-highlights="Hoppers &amp; Pol Sambol, Single-Estate Tea, Spice Garden Visits"
+              >
+                Read Story →
+              </button>
+            </div>
+          </article>
+
+          <article class="journal-card">
+            <div class="journal-card__img">
+              <img src="assets/images/dest-ella.jpg" alt="Scenic mountain railway bridge in Ella" />
+            </div>
+            <div class="journal-card__body">
+              <div class="journal-card__meta">
+                <span>Scenic Routes</span>
+                <span>• 4 Min Read</span>
+              </div>
+              <h3>Riding the Clouds: Kandy to Ella by Vintage Rail</h3>
+              <p>Practical tips for booking observation seats, catching morning mist, and pairing your ride with tea-trail walks.</p>
+              <button
+                class="read-more-btn"
+                data-modal-img="assets/images/dest-ella.jpg"
+                data-modal-tag="Travel Journal | Scenic Routes"
+                data-modal-title="Riding the Clouds: Kandy to Ella by Vintage Rail"
+                data-modal-desc="Glide past misty valleys, tea pluckers, and stone viaducts between Hatton and Demodara. Reserve 2nd-class window or observation seats early and step off in Ella for mountain views."
+                data-modal-highlights="Observation Car Tips, Tea Estate Stops, Nine Arch Sunrise"
+              >
+                Read Story →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section">
+      <div class="container">
+        <div class="newsletter-box">
+          <div>
+            <h2>Carry Ceylon Inspiration in Your Inbox</h2>
+            <p>Seasonal island guides, new boutique stays, and curated Sri Lanka travel notes.</p>
+            <p id="newsletterMsg" style="color: var(--teal-700); font-weight: 600; margin-top: 0.6rem;"></p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Enter your email address" required aria-label="Email address" />
+            <button type="submit" class="btn btn--primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-wrap">
+            <img src="assets/images/logo.png" alt="Ceylon Lovely Travels" />
+          </div>
+          <p>
+            Crafting memorable journeys across Sri Lanka's beaches, misty highlands, ancient cities, and wildlife parks.
+          </p>
+          <div class="social-row">
+            <a href="#home" class="social-btn" aria-label="Instagram">IG</a>
+            <a href="#home" class="social-btn" aria-label="Facebook">FB</a>
+            <a href="#home" class="social-btn" aria-label="YouTube">YT</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Destinations</h4>
+          <ul>
+            <li><a href="#destinations">Sigiriya &amp; Cultural Triangle</a></li>
+            <li><a href="#destinations">Galle Fort &amp; Unawatuna</a></li>
+            <li><a href="#destinations">Ella &amp; Tea Country</a></li>
+            <li><a href="#destinations">Yala National Park</a></li>
+            <li><a href="#destinations">Mirissa &amp; Weligama</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#experiences">Culinary &amp; Tea Trails</a></li>
+            <li><a href="#experiences">Ayurveda &amp; Wellness</a></li>
+            <li><a href="#stays">Boutique Partner Stays</a></li>
+            <li><a href="#plan-trip">Visa &amp; Travel Basics</a></li>
+            <li><a href="#journal">Travel Journal</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact &amp; Inquiries</h4>
+          <ul>
+            <li><a href="mailto:hello@ceylonlovelytravels.lk">hello@ceylonlovelytravels.lk</a></li>
+            <li><a href="#plan-trip">+94 11 245 8890</a></li>
+            <li><a href="#plan-trip">Colombo | Galle | Kandy, Sri Lanka</a></li>
+            <li><a href="#plan-trip">Request Custom Itinerary</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Ceylon Lovely Travels. All rights reserved.</span>
+        <span>Images &amp; aerial footage via Wikimedia Commons (CC0 / CC BY / CC BY-SA).</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-hero">
+        <img id="modalImg" src="" alt="" />
+        <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <span class="eyebrow" id="modalTag">Destination Guide</span>
+        <h3 id="modalTitle">Title</h3>
+        <p id="modalDesc">Description</p>
+        <div class="modal-tags" id="modalTags"></div>
+        <a href="#plan-trip" class="btn btn--primary" onclick="document.getElementById('detailModal').classList.remove('open'); document.body.style.overflow='';">
+          Add to My Trip Plan
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
